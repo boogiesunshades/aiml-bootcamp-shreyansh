@@ -1,0 +1,7 @@
+The morning team arrived early and reviewed the project plan.
+Asha checked the notebook, while Ravi prepared the sample data.
+The team discussed Python tools, clean text, and useful libraries.
+
+Later, Meera tested the code and recorded each result.
+The project plan was updated after the team reviewed the results.
+Python makes repeated text analysis easier when the input is cleaned first.
